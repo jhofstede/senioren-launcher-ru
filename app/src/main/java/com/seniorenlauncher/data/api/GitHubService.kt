@@ -7,7 +7,7 @@ interface GitHubService {
     suspend fun getLatestRelease(): GitHubRelease
 
     companion object {
-        /** Where this app's releases are published (see the release skill). */
-        const val REPO = "yhurynovich/senioren-launcher-ru"
+        /** Where this app's releases are published. Our fork: builds signed with our own key (see FORK.md). */
+        const val REPO = "jhofstede/senioren-launcher-ru"
     }
 }

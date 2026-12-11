@@ -17,8 +17,9 @@ android {
         applicationId = "com.seniorenlauncher"
         minSdk = 26
         targetSdk = 36
-        versionCode = 22
-        versionName = "1.5.0"
+        // Fork: upstream versionCode * 100 + our build, versionName "<upstream>-jh.<build>" (see FORK.md).
+        versionCode = 2201
+        versionName = "1.5.0-jh.1"
     }
 
     // Telegram API credentials: read from telegram.properties (git-ignored). See TELEGRAM.md.
@@ -68,6 +69,10 @@ android {
     }
 
     buildTypes {
+        // Fork: our releases are the debug build (like upstream's), signed with our own key so updates install.
+        debug {
+            if (hasSigning) signingConfig = signingConfigs.getByName("release")
+        }
         release {
             if (hasSigning) signingConfig = signingConfigs.getByName("release")
             isMinifyEnabled = true
