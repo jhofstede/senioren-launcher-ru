@@ -9,4 +9,6 @@
     <string name="pin_new">New PIN</string>
     <string name="pin_repeat">Repeat the new PIN</string>
     <string name="pin_mismatch">The two PINs were not the same. Choose the new PIN again.</string>
+    <string name="open_device_management">🛠️ Open device management</string>
+    <string name="open_device_management_hint">Opens the app that manages this phone (for example OwnDroid). If there is none, Android\'s settings.</string>
 </resources>

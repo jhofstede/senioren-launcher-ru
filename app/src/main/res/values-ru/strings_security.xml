@@ -9,4 +9,6 @@
     <string name="pin_new">Новый PIN</string>
     <string name="pin_repeat">Повторите новый PIN</string>
     <string name="pin_mismatch">PIN-коды не совпали. Выберите новый PIN ещё раз.</string>
+    <string name="open_device_management">🛠️ Открыть управление устройством</string>
+    <string name="open_device_management_hint">Открывает приложение, которое управляет этим телефоном (например, OwnDroid). Если его нет — настройки Android.</string>
 </resources>

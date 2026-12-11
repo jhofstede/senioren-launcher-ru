@@ -9,4 +9,6 @@
     <string name="pin_new">Yeni PIN</string>
     <string name="pin_repeat">Yeni PIN\'i tekrarlayın</string>
     <string name="pin_mismatch">İki PIN aynı değildi. Yeni PIN\'i tekrar seçin.</string>
+    <string name="open_device_management">🛠️ Cihaz yönetimini aç</string>
+    <string name="open_device_management_hint">Bu telefonu yöneten uygulamayı açar (örneğin OwnDroid). Yoksa Android ayarlarını açar.</string>
 </resources>

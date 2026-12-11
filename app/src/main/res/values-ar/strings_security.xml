@@ -9,4 +9,6 @@
     <string name="pin_new">رمز PIN الجديد</string>
     <string name="pin_repeat">أعد إدخال رمز PIN الجديد</string>
     <string name="pin_mismatch">رمزا PIN غير متطابقين. اختر رمز PIN الجديد مرة أخرى.</string>
+    <string name="open_device_management">🛠️ فتح إدارة الجهاز</string>
+    <string name="open_device_management_hint">يفتح التطبيق الذي يدير هذا الهاتف (مثل OwnDroid). وإن لم يوجد، يفتح إعدادات Android.</string>
 </resources>

@@ -9,4 +9,6 @@
     <string name="pin_new">Nieuwe PIN</string>
     <string name="pin_repeat">Herhaal de nieuwe PIN</string>
     <string name="pin_mismatch">De twee PIN-codes waren niet gelijk. Kies de nieuwe PIN opnieuw.</string>
+    <string name="open_device_management">🛠️ Apparaatbeheer openen</string>
+    <string name="open_device_management_hint">Opent de app die deze telefoon beheert (bijvoorbeeld OwnDroid). Is er geen, dan de Android-instellingen.</string>
 </resources>
